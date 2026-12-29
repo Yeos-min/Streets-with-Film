@@ -1,0 +1,16 @@
+거리의 차 모델 (2026-12-16, 예오스가 Sketchfab에서 골라 내려받음). 셋 다 CC BY 4.0: 무료로 쓰고 고쳐도 되지만 만든 사람을 꼭 적어야 한다.
+http://creativecommons.org/licenses/by/4.0/
+
+car_kiri.glb  (승용차), cab_kiri.glb  (그 차의 실내)
+  "Kiri '86 - Low poly model" by Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky)
+  https://sketchfab.com/3d-models/kiri-86-low-poly-model-5c17c582ef9549798f694b660feea42a
+car_lct.glb  (트럭), cab_lct.glb  (그 차의 실내)
+  "LCT 3000 '95 - Low poly model" by Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky)
+  https://sketchfab.com/3d-models/lct-3000-95-low-poly-model-663a0953c038434a918cb85725c88ffa
+car_crown.glb  (택시와 큰 승용차), cab_crown.glb  (차 안 시점의 실내)
+  "Toyota Crown Super Deluxe Mild Hybrid" by Andrasfi Games (https://sketchfab.com/andrasfi1027)
+  https://sketchfab.com/3d-models/toyota-crown-super-deluxe-mild-hybrid-6e357d856df44d98a615cac1d0c30b56
+
+고친 것(Claude): 바깥에서 안 보이는 면과 실내를 뺐다. 회사 엠블럼을 뺐다. 번호판을 일본식 견본 번호(12-34)로 새로 그렸다. 면을 줄이고 먼 차용을 따로 만들었다. 텍스처를 한 장으로 모았다. 크라운을 0.93배로 줄이고 지붕 표시등을 붙였다.
+실내(2026-12-17): 앉은 눈에서 보이는 면만 남겼다. 승용차와 트럭은 왼쪽 핸들을 오른쪽 핸들로 뒤집었다. 크라운 원본에 붙어 있던 실제 계기판·오디오 사진은 빼고 새로 그린 그림으로 바꿨다. 번호판은 차마다 다른 번호로 화면에서 그린다.
+원본: 3D assets/ 의 kiri_86_-_low_poly_model.glb, lct_3000_95_-_low_poly_model.glb, toyota_crown_super_deluxe_mild_hybrid.glb. 만든 도구: prototype/tools/cars/

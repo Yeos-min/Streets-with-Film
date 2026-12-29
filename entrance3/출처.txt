@@ -1,0 +1,21 @@
+entrance3/room.glb에 들어간 모델 출처 (codex/room.html의 목록에서 옮김)
+Sketchfab 모델은 CC BY 4.0, Poly Haven 모델은 CC0. 웹용으로 면을 줄이고, 텍스처를 압축하고, 빛을 구워 넣었다.
+CC BY 4.0은 공개할 때 출처를 보이는 곳에 적어야 한다.
+
+- Modern Fabric Sofa · Renend Studio  https://sketchfab.com/3d-models/modern-fabric-sofa-low-poly-game-ready-5a1ccfe43ffd4f1883abe4dca7d2b3bb
+- Old Table Lamp V01 · MAR.COS.  https://sketchfab.com/3d-models/old-table-lamp-v01-cecd36db0c90422cbd81c2a0c3ace4f0
+- Minolta X-300 · radovan_stastny  https://sketchfab.com/3d-models/minolta-x-300-1a6f1b545dbb442386e8365c55e8a6ce
+- Curtains · Heliona  https://sketchfab.com/3d-models/curtains-a83e1baf822a4442b0f50ed70d449198
+- 90s VHS Player with Remote, Tape and Tape Box · bobbycactus  https://sketchfab.com/3d-models/90s-vhs-player-with-remote-tape-and-tape-box-e37e6a6f3e494542a76b88ce9fc1ee27
+- Office Chair · Tyler P Halterman  https://sketchfab.com/3d-models/office-chair-87a8de3461bf44848f3629fa8a8dcd68
+- Indoor air conditioner unit · Rylae Shylna  https://sketchfab.com/3d-models/indoor-air-conditioner-unit-d93c5557a9ba46afbb00e35f48343077
+- 35mm Film Roll · Alligator Alex (라벨 변경)  https://sketchfab.com/3d-models/35mm-film-roll-6d8a6d290de043e898420a04072a3a1e
+- Worn Sneakers · AntonCla  https://sketchfab.com/3d-models/worn-sneakers-50c4880321f74c06a1253cf16867b6db
+- Wooden Table 01  https://polyhaven.com/a/WoodenTable_01
+- Potted Plant 02 · Potted Plant 04 https://polyhaven.com/a/potted_plant_04  https://polyhaven.com/a/potted_plant_02
+- Boombox · Thomas Paul Mouilleron  https://polyhaven.com/a/boombox
+- Television 02 · Benny Weimer  https://polyhaven.com/a/television_02
+
+entrance3/font의 글꼴. 모두 SIL Open Font License 1.1이고 쓰는 글자만 남기고 줄였다
+- voice.woff2 나눔명조 ExtraBold · Copyright (c) 2010, NHN Corporation (http://www.nhncorp.com)  받은 곳: npm @fontsource/nanum-myeongjo 6.0.0
+- info.woff2 Gothic A1 Medium · (C) Copyright HanYang I&C Co.,Ltd.  받은 곳: npm @fontsource/gothic-a1 6.0.0

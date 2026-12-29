@@ -1,0 +1,4 @@
+tree_a.webp, tree_n.webp, tree.json
+- 나무 모양: ez-tree 1.1.0 (MIT License, Copyright (c) Daniel Greenheck, https://github.com/dgreenheck/ez-tree)의 "Oak Medium" 설정으로 만든 메시(잎 수 40, 잎 크기 2.2로 바꿈).
+- 8방향에서 찍어 구운 그림이다(2026-12-11, claude.ai의 Claude). 잎 무리 그림과 색, 껍질 색은 굽는 도구에서 새로 그렸다. ez-tree에 든 잎·껍질 그림은 쓰지 않았다.
+- ez-tree 라이브러리 자체는 이 폴더에 없다(굽는 데만 썼다).

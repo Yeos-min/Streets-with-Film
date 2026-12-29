@@ -1,0 +1,45 @@
+거리 소리 (2026-12-08, Claude가 만듦)
+
+rain_street, rain_umbrella, city, cafe, step1~6, puddle1~6
+  earshot 1.0.0으로 만들었다(https://github.com/Leonxlnx/earshot, MIT). 저작권이 풀린(CC0·퍼블릭 도메인) 녹음을 숫자로 배워 새로 만든 소리다.
+  쓴 소리 이름: rain/street, rain/umbrella, city/distant, cafe/busy, step/concrete, step/puddle
+car_wet, car_engine
+  녹음이 아니라 Claude가 계산으로 만든 임시 소리다(걸러낸 잡음, 낮은 배음).
+
+mp3는 24초(차는 12초)를 되풀이하고, 이음매가 안 들리게 끝에 앞부분 1초를 덧붙였다.
+
+bike_pedal, bike_coast_fast, bike_coast_slow (2026-12-12)
+  녹음: "Bicycle Pedalling Rolling Braking_01", Rudmer_Rotteveel, Freesound 719482
+  https://freesound.org/people/Rudmer_Rotteveel/sounds/719482/  라이선스 CC0(출처 표기 의무 없음, 그래도 적어 둔다)
+  원본(28초)에서 잘랐다: 페달 15.0~19.0초, 굴러감 빠름 22.0~22.8초·느림 25.0~25.8초(끝을 처음에 60ms 겹쳐 이어 돌게 했다). 모노로 합치고 최대 크기를 -1dB로 맞췄다(Claude).
+  원본 파일은 맨 위 폴더의 Sounds/에 있다.
+
+bike_brake_a (2026-12-12, 바꿈)
+  녹음: "Fast bicycle ride 1", unfa, Freesound 160160
+  https://freesound.org/s/160160  라이선스 CC0(출처 표기 의무 없음)
+  원본(73초)의 1:11.00~1:12.10(1.1초): 젖은 아스팔트를 긁는 마찰음에서 멈출 때까지. 거르기·속도 바꾸기 없이 그대로(스테레오 48kHz), 앞 10ms·끝 50ms만 부드럽게 했다.
+bike_brake_loop, bike_brake_end (2026-12-12, 같은 녹음)
+  loop: 1:11.10~1:11.65의 마찰음을 끝 0.1초를 처음에 겹쳐(같은 세기로) 이음매 없이 되풀이되는 0.45초로 만들었다(Claude). end: 1:11.55~1:12.10, 앞 10ms·끝 50ms를 부드럽게.
+  같은 날 만든 bike_brake_b(1:10.40~), bike_brake_c(1:09.80~)는 앞에 달리는 소리·끼익이 있어서 쓰지 않는다. 예전 bike_brake.wav(걸러낸 것)도 쓰지 않는다.
+  원본 파일은 맨 위 폴더의 Sounds/에 있다.
+bike_stop (2026-12-12, 예오스가 직접 자름) — 지금 쓰는 브레이크 소리
+  원본 Sounds/Bike stop.wav(1.47초, 96kHz 스테레오)를 48kHz로만 바꿨다. 어느 녹음인지 Claude가 맞춰 봤다: unfa 녹음(Freesound 160160, CC0)의 1:10.36~1:11.83(상관 0.98).
+  위의 bike_brake_a·loop·end는 이제 안 쓴다.
+vending_hum, fluorescent, shutter_far, bike_bell (2026-12-12, 예오스가 이어샷 결과에서 고름)
+  Claude Code가 이어샷(earshot 1.0.0, MIT)으로 만든 소리를 그대로 옮겼다: vending_hum = Sounds/earshot/shop/vending_hum_loop_2.wav, fluorescent = event/fluorescent_loop_3.wav,
+  shutter_far = event/shutter_far_1.wav, bike_bell = bell/bell_single_2.wav. 이어샷이 렌더한 소리는 만든 사람 것(출처 표기 의무 없음), 바탕 녹음은 CC0(Sounds/earshot/출처.txt).
+  bike_bell은 아직 안 쓴다(자전거 탄 행인을 넣을 때).
+
+camera_shutter (2026-12-16, 예오스가 코덱스가 찾은 후보 다섯에서 고름: 2번) — 자동 촬영의 셔터 소리
+  녹음: 미놀타 XG-1, drewtait, Freesound 676375
+  https://freesound.org/people/drewtait/sounds/676375/  라이선스 CC0(출처 표기 의무 없음)
+  Sounds/camera_shutter/shutter_2.wav를 그대로 옮겼다. 자른 구간과 원본은 Sounds/camera_shutter/출처.txt.
+
+cab_rain, cab_rain_light (2026-12-16, 예오스가 Claude가 찾은 후보에서 고름) — 차 안 시점의 빗소리
+  녹음: Rain from inside car, jankooiker, Freesound 237941. 시동을 끈 차 운전석에서 양쪽 귀 자리로 녹음.
+  https://freesound.org/s/237941/  라이선스 CC0(출처 표기 의무 없음)
+  굵은 비는 2:33부터, 약한 비는 0:10.5부터 24초씩 잘라 끝과 처음을 2초 겹쳐 이었다. 35Hz 아래를 깎았다.
+cab_wiper1~3 (2026-12-16, 예오스가 고름) — 차 안에서 들리는 와이퍼
+  녹음: Windshield wipers, gyzhor, Freesound 874304. 엔진·비 없이 차 안에서 녹음.
+  https://freesound.org/people/gyzhor/sounds/874304/  라이선스 CC0(출처 표기 의무 없음)
+  왕복 한 번씩 세 토막(0:20.57, 0:01.77, 0:00.30부터 1.5초쯤). 잡음을 줄이고 크기를 맞췄다.

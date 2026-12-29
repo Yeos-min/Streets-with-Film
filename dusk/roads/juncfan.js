@@ -1,0 +1,14 @@
+// 교차로 바닥을 부채꼴로 펼 가운데 점(2026-12-28, claude.ai의 Claude). 그리는 쪽(roads/surface.js)과 발밑 높이(lots/groundfn.js)가 같은 점을 쓴다.
+//   넓이 중심에서 가장자리가 다 보이면 그 점. 좁은 길이 비스듬히 붙어 안 보이는 데가 있으면, 다 보이는 자리(모든 변의 안쪽) 가운데 거기서 가장 가까운 점. 그런 자리가 없으면 null
+//   전에는 안 보이면 가장자리 점끼리 바로 이어서(폭 20m 넘는 세모들) 땅의 높낮이와 10~14cm 어긋났다
+export const seesAll = (P, [x, y]) => { const n = P.length; let ar = 0; for (let i = 0; i < n; i++) { const a = P[i], q = P[(i + 1) % n]; ar += a[0] * q[1] - q[0] * a[1]; } const sg = Math.sign(ar); for (let i = 0; i < n; i++) { const a = P[i], q = P[(i + 1) % n]; if (((a[0] - x) * (q[1] - y) - (a[1] - y) * (q[0] - x)) * sg < -0.02 * Math.hypot(a[0] - x, a[1] - y) - 1e-4) return false; } return true; }; // 2cm까지 되접히는 것은 봐준다(연석 굽이의 몇 cm짜리 변 때문에 가운데를 3m 옮기지 않게)
+export function fanAt(P) {
+  const n = P.length; let cx = 0, cy = 0, ar = 0; for (let i = 0; i < n; i++) { const a = P[i], q = P[(i + 1) % n], k = a[0] * q[1] - q[0] * a[1]; ar += k; cx += (a[0] + q[0]) * k; cy += (a[1] + q[1]) * k; }
+  cx /= 3 * ar; cy /= 3 * ar; const sg = Math.sign(ar); if (seesAll(P, [cx, cy])) return [cx, cy];
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity; for (const p of P) { x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); } let K = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+  for (let i = 0; i < n && K.length > 2; i++) { const a = P[i], q = P[(i + 1) % n], dx = q[0] - a[0], dy = q[1] - a[1]; if (Math.hypot(dx, dy) < 1e-4) continue; const f = p => (dx * (p[1] - a[1]) - dy * (p[0] - a[0])) * sg, O = []; for (let k = 0; k < K.length; k++) { const p = K[k], r = K[(k + 1) % K.length], u = f(p), v = f(r); if (u >= 0) O.push(p); if ((u > 0 && v < 0) || (u < 0 && v > 0)) { const t = u / (u - v); O.push([p[0] + (r[0] - p[0]) * t, p[1] + (r[1] - p[1]) * t]); } } K = O; }
+  if (K.length < 3) return null; let kx = 0, ky = 0, kr = 0; for (let i = 0; i < K.length; i++) { const a = K[i], q = K[(i + 1) % K.length], k = (a[0] - K[0][0]) * (q[1] - K[0][1]) - (q[0] - K[0][0]) * (a[1] - K[0][1]); kr += k; kx += (a[0] + q[0] - 2 * K[0][0]) * k; ky += (a[1] + q[1] - 2 * K[0][1]) * k; }
+  if (Math.abs(kr) < 0.04) return null; const c = [K[0][0] + kx / 3 / kr, K[0][1] + ky / 3 / kr];
+  let b = null, best = Infinity; for (let i = 0; i < K.length; i++) { const a = K[i], q = K[(i + 1) % K.length], dx = q[0] - a[0], dy = q[1] - a[1], t = Math.max(0, Math.min(1, ((cx - a[0]) * dx + (cy - a[1]) * dy) / (dx * dx + dy * dy || 1e-9))), x = a[0] + dx * t, y = a[1] + dy * t, d = Math.hypot(x - cx, y - cy); if (d < best) { best = d; b = [x, y]; } }
+  const l = Math.hypot(c[0] - b[0], c[1] - b[1]), u = Math.min(1, 0.1 / (l || 1)), m = [b[0] + (c[0] - b[0]) * u, b[1] + (c[1] - b[1]) * u]; return seesAll(P, m) ? m : seesAll(P, c) ? c : null; // 넓이 중심에서 가장 가까운 데로 (10cm 안쪽)
+}

@@ -1,0 +1,32 @@
+/* 글은 방 안의 벽, 책상, 간판, 문에 그려진다(home.js). 여기 남은 글은 화면을 못 보는 사람과 3D가 안 되는 기기를 위한 것이다. */
+@font-face { font-family: 'Voice'; font-weight: 800; font-display: block; src: url(font/voice.woff2) format('woff2'); }
+@font-face { font-family: 'Info'; font-weight: 500; font-display: block; src: url(font/info.woff2) format('woff2'); }
+:root { --lamp: #ffd08a; --ink: #20140c; --m: clamp(18px, 3.4vw, 60px); }
+* { box-sizing: border-box; margin: 0; }
+html { background: #1a120d; scrollbar-width: none; } html::-webkit-scrollbar { display: none; }
+body { color: #f6ead6; font: 500 17px/1.7 'Info', 'Malgun Gothic', sans-serif; letter-spacing: -.02em; word-break: keep-all; }
+#view, #fade { position: fixed; inset: 0; }
+#view { background: #1a120d url(img/first.webp) center / auto 100% no-repeat; }
+#view canvas { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity .7s; }
+#view.on canvas { opacity: 1; }
+body.hot { cursor: pointer; }
+.out { position: fixed; z-index: 3; right: var(--m); top: clamp(20px, 3.8vh, 46px); padding: .55em 1.15em .6em; background: var(--lamp); color: var(--ink); font-size: clamp(17px, 1.3vw, 23px); line-height: 1.35; text-decoration: none; transition: opacity .3s; }
+.out:hover { background: #fff3dc; }
+.out.off { opacity: 0; pointer-events: none; }
+.out:focus-visible, #plan button:focus-visible { box-shadow: 0 0 0 3px #20140c, 0 0 0 6px #ffd08a; }
+/* 평면도: 지금 서 있는 자리와 보는 쪽. 누르면 그 자리로 간다 */
+#plan { position: fixed; z-index: 3; left: var(--m); bottom: calc(clamp(16px, 3.4vh, 40px) + env(safe-area-inset-bottom)); width: clamp(104px, 9vw, 150px); }
+#plan { transition: opacity .3s; } #plan.off { opacity: 0; pointer-events: none; }
+#plan svg { display: block; width: 100%; fill: none; stroke: #f6ead6; filter: drop-shadow(0 0 3px rgba(10, 6, 4, .75)); }
+#plan .w { stroke-width: 1.9; } #plan .t, #plan .d { stroke-width: .7; opacity: .62; }
+#plan .p { stroke: none; fill: var(--lamp); } #plan .p path { opacity: .42; }
+#plan button { position: absolute; width: 34%; height: 34%; min-width: 40px; min-height: 40px; transform: translate(-50%, -50%); background: none; border: 0; border-radius: 50%; cursor: pointer; }
+#text { height: 782svh; }
+#text section { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#fade { z-index: 5; background: #04060b; opacity: 0; pointer-events: none; transition: opacity .55s; } #fade.on, .in #fade { opacity: 1; } .in #view { background-image: none !important; } .in .out, .in #plan { opacity: 0; pointer-events: none; }
+body.flat #plan { display: none; } body.flat #view { position: relative; height: 70svh; background-size: cover; }
+body.flat #text { height: auto; padding: 40px var(--m) 100px; } body.flat #text section { position: static; width: auto; height: auto; clip-path: none; margin-bottom: 56px; } body.flat a { color: var(--lamp); }
+body.flat h1, body.flat h2 { font: 800 34px/1.4 'Voice', serif; }
+.back #view { background-image: url(img/back.webp); } /* 나가 본 사람은 불러오는 동안의 그림부터 「돌아오셨네요」 */
+@media (max-aspect-ratio: 4/5) { #view { background-image: url(img/first-tall.webp); } .back #view { background-image: url(img/back-tall.webp); } }
+@media (max-height: 519px) and (min-aspect-ratio: 4/5) { #view { background-size: auto 127.7%; } }

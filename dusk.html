@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="build" content="2026-12-29 23:03">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>초저녁 거리</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #6b80ae; font-family: "Pretendard", "Malgun Gothic", system-ui, sans-serif; }
+  canvas { display: block; touch-action: none; }
+  #start { position: fixed; inset: 0; z-index: 10; background: #050404; } /* 처음 화면(dusk/ui/start.js가 채운다, 「UI」 2026-12-15) */
+  #stats { position: fixed; left: 10px; top: 10px; z-index: 11; color: #fff; font-size: 12px; line-height: 1.5; background: rgba(16, 24, 48, .6); padding: 7px 10px; border-radius: 6px; white-space: pre; pointer-events: none; font-variant-numeric: tabular-nums; }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
+</head>
+<body>
+<div id="start"></div>
+<script>
+  if (matchMedia('(pointer: coarse)').matches) document.body.classList.add('touch');
+  { const fail = m => { if (window.__dusk || window.__duskFail) return; window.__duskFail = m; window.__startFail?.(m); }; // 처음 화면(start.js)이 ERR로 보인다
+    addEventListener('error', e => fail(e.message || '파일을 못 읽었다'), true); addEventListener('unhandledrejection', e => fail((e.reason && e.reason.message) || e.reason)); }
+</script>
+<div id="stats" hidden></div>
+<script type="module" src="dusk/ui/start.js"></script>
+<script type="module" src="dusk/main.js"></script>
+</body>
+</html>

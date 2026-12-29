@@ -1,0 +1,9 @@
+bike_front.glb (2026-12-12)
+  원본: "Classic Bicycle | LowPoly | Game ready", by__Rx
+  https://sketchfab.com/3d-models/classic-bicycle-lowpoly-game-ready-da6507928c0c4a5c8776008cdb9f747e
+  작가: https://sketchfab.com/by__Rx
+  라이선스: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/) — 공개할 때 이 출처를 같이 적는다.
+  고친 것(claude.ai의 Claude): 몸체(frame)·조향축을 따라 도는 것(steer)·앞바퀴(wheel)·뒷바퀴(wheel_rear)로 나눴다(지운 부분 없음).
+    크기를 앞바퀴 반지름 0.33m에 맞추고 앞이 -Z가 되게 돌려 옮겼다. 텍스처 세 장(1024)은 그대로 쓰고 JPEG로 다시 담았다.
+  원본 파일: 맨 위 3D assets/classic_bicycle__lowpoly__game_ready.glb
+  고친 것 2(2026-12-26, claude.ai의 Claude): 같은 재질의 메시 66개를 도는 부분마다 하나씩 네 개로 합치고(그리기 66번 → 4번), 텍스처를 webp로, 정점을 정수로 담았다(2.02MB → 0.82MB). 모양은 그대로다.

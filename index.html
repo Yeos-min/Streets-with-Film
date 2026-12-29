@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="build" content="2026-12-29 23:03">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>어서 오세요</title>
+<meta name="theme-color" content="#1a120d">
+<link rel="icon" href="data:,">
+<link rel="preload" as="font" type="font/woff2" href="entrance3/font/voice.woff2" crossorigin>
+<link rel="preload" as="fetch" href="entrance3/room.glb" crossorigin>
+<link rel="stylesheet" href="entrance3/home.css">
+<script>/* 돌아온 사람: 택시에서 내렸으면 현관으로 들어오고(in), 나가 본 적이 있으면 첫 그림부터 「돌아오셨네요」(back) */ try { var R = document.documentElement.classList; if (sessionStorage.getItem('dusk.back')) R.add('in'); var b9 = /[?&]been=(\w)/.exec(location.search); if (b9 ? b9[1] !== '0' : localStorage.getItem('dusk.been')) { R.add('back'); document.title = '돌아오셨네요'; } } catch (e) {}</script>
+<script type="importmap">{ "imports": { "three": "./entrance3/lib/three.module.min.js", "three/addons/": "./entrance3/lib/jsm/" } }</script>
+</head>
+<body>
+<div id="view" data-el="방" aria-hidden="true"></div>
+<div data-el="빗소리" hidden></div>
+<div data-el="돌아오기" hidden></div>
+<a class="out" id="out" href="dusk.html" data-el="나가기">나가기</a>
+<nav id="plan" data-el="평면도" aria-label="방 안 자리">
+  <svg viewBox="-16 -6 82 72" aria-hidden="true">
+    <path class="w" d="M0 0H60V50H14.7M5.5 50H0V35M0 9V0"/><path class="t" d="M-12.5 0H0M-12.5 0V36.5H0M0 9V35M7.2 0H23.2M18.2 50V36.5H0M31.5 1.5H54.6V4H31.5ZM30 23.5H51.6V33.5H30ZM7 0.5H23V6.6H7Z"/><path class="d" d="M14.7 50A9.2 9.2 0 0 1 5.5 59.2V50"/>
+    <g class="p" id="me"><path d="M0 0L-5.5 -9A10.5 10.5 0 0 1 5.5 -9Z"/><circle r="2.7"/></g>
+  </svg>
+  <button type="button" aria-label="방" style="left:78%;top:54%"></button><button type="button" aria-label="책상" style="left:37%;top:14%"></button><button type="button" aria-label="베란다" style="left:12%;top:39%"></button><button type="button" aria-label="현관" style="left:31%;top:70%"></button>
+</nav>
+<main id="text">
+  <section><h1 data-el="인사">어서 오세요</h1><p data-el="한마디">여기는 지금 저녁이에요.</p><h1 data-el="다시 온 인사">돌아오셨네요</h1><p data-el="다시 온 한마디">여기는 아직 저녁이에요.</p><p data-el="텔레비전">비가 싫으면 다른 날을 고르세요</p><p data-el="고른 날">○요일에 나가요</p></section>
+  <section><h2 data-el="설명">느긋하게 거닐며<br>사진 찍는 곳이에요</h2><p data-el="사진">마음에 드는 장면이 나오면 저절로 찍혀요. 필름은 서른여섯 장이에요.</p></section>
+  <section><h2 data-el="발코니">이곳은 일본의<br>어느 도시예요</h2><p data-el="발코니 설명">끝없이 이어진 거리로<br>나갈 때마다 다른 동네예요.</p></section>
+  <section><h2 data-el="걷기">발길 닿는 대로</h2><p data-el="걷기 설명">가만히 두면 알아서 걸어요. 가고 싶은 데가 생기면 직접 걸어도 돼요.</p></section>
+  <section><a href="dusk.html" data-el="현관문">나가기</a><p data-el="배웅">다녀오세요</p></section>
+</main>
+<div id="fade" data-el="엘리베이터"></div>
+<script type="module" src="entrance3/home.js"></script>
+</body>
+</html>

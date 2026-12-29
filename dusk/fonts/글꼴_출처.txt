@@ -1,0 +1,38 @@
+간판 글꼴 다섯 개(2026-12-08, Claude가 받음). 모두 SIL Open Font License 1.1. 쓰는 글자만 남기고 줄였다(글자표.txt).
+
+ShipporiMinchoB1-ExtraBold.subset.woff2
+  Copyright 2021 The Shippori Mincho Project Authors (https://github.com/fontdasu/ShipporiMincho)
+  https://github.com/google/fonts/tree/main/ofl/shipporiminchob1
+YujiSyuku-Regular.subset.woff2
+  Copyright 2021 The Yuji Project Authors (https://github.com/Kinutafontfactory/Yuji)
+  https://github.com/google/fonts/tree/main/ofl/yujisyuku
+ZenMaruGothic-Black.subset.woff2
+  Copyright 2021 The Zen Maru Gothic Project Authors (https://github.com/googlefonts/zen-marugothic)
+  https://github.com/google/fonts/tree/main/ofl/zenmarugothic
+ReggaeOne-Regular.subset.woff2
+  Copyright 2020 The Reggae Project Authors (https://github.com/fontworks-fonts/Reggae)
+  https://github.com/google/fonts/tree/main/ofl/reggaeone
+MochiyPopOne-Regular.subset.woff2
+  Copyright 2020 The Mochiypop Project Authors (https://github.com/fontdasu/Mochiypop)
+  https://github.com/google/fonts/tree/main/ofl/mochiypopone
+
+라이선스 전문은 OFL.txt와 같다.
+
+UI 글꼴(2026-12-15, claude.ai의 Claude가 받음. 기획 md 15장 「UI」). SIL Open Font License 1.1.
+BarlowCondensed-Medium.latin.woff2, BarlowCondensed-SemiBold.latin.woff2
+  Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+  받은 곳: npm @fontsource/barlow-condensed 5.3.1의 latin 500·600(이름만 바꿈)
+
+세그먼트 글꼴(2026-12-15, claude.ai의 Claude가 받음. 기획 md 15장 「UI」의 LCD 판). SIL Open Font License 1.1, 라이선스 전문은 DSEG-LICENSE.txt.
+DSEG7Classic-Bold.woff2, DSEG14Classic-Bold.woff2
+  Copyright (c) 2017, keshikan (http://www.keshikan.net), with Reserved Font Name "DSEG".
+  받은 곳: npm dseg 0.46.0(https://github.com/keshikan/DSEG)
+
+DelaGothicOne-Regular.subset.woff2 (2026-12-26, claude.ai의 Claude가 줄임)
+  원본 DelaGothicOne-Regular.ttf(2.51MB)는 이 폴더에 그대로 있다. 도시의 간판에 나오는 글자가 이 글꼴에 없으면 다른 글꼴로 나오므로, 간판 말을 새로 넣은 뒤에는 원본에서 다시 줄인다:
+  python prototype/tools/font_dela.py (fonttools와 brotli가 있어야 한다)
+
+엘리베이터 글꼴(2026-12-29, claude.ai의 Claude가 받아 줄임). SIL Open Font License 1.1.
+lift-sign.woff2 (게시판의 조작 방법)
+  Gothic A1 ExtraBold. (C) Copyright HanYang I&C Co.,Ltd.
+  받은 곳: npm @fontsource/gothic-a1 6.0.0의 korean·latin 800. 쓰는 글자만 남겼다

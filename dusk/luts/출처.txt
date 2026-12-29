@@ -1,0 +1,19 @@
+필름 색(.cube) 파일의 출처와 라이선스 (2026-12-08에 받음)
+받은 곳: https://github.com/monoproxy/m-mode-luts  입력·출력 모두 sRGB, 33칸. 내용은 바꾸지 않았다(아래 "다른 모음" 3종은 빼고).
+
+[필름 15종] C200, EKTACHROME-E100, EKTAR-100, GOLD-200, KODACHROME-64, PORTRA-160/400/800, PRO-400H, PROVIA-100F, SUPERIA-400, ULTRAMAX-400, VELVIA-100, VISION3-250D/500T
+  CC BY-SA 4.0. Andrea Volpato의 spektrafilm(https://github.com/andreavolpato/spektrafilm)으로 만든 것을 M-MODE(Monoproxy Studio)가 .cube로 구웠다.
+  웹에 올릴 때: Andrea Volpato와 spektrafilm을 적고 링크를 건다. 라이선스 링크를 둔다. 파일을 고치면 고쳤다고 적고, 고친 파일도 같은 라이선스로 공개한다.
+[흑백] TRI-X-400   MIT. Joao Almeida의 t3mujinpack(https://github.com/t3mujin/t3mujinpack). 저작권 글을 같이 둔다.
+[M-MODE가 만든 색 12종] FADE-M, ROSE-P, WARM-Y, CHROME-C, BLEACH-B, BLUE-S, CINE-G, GOLD-H, MONO-W, MOSS-G, NOIR-K, TEAL-O   CC BY 4.0. M-MODE를 적고 https://m-mode.cam 링크를 건다.
+[다른 모음에서 받은 3종] 받은 곳: https://github.com/sjclijie/grmod-origin-luts  65칸을 33칸으로 줄였다(한 칸씩 건너뛰어 남김. 값은 그대로).
+  ETERNA-500T, AEROCOLOR-IV   MIT. Jan Lohse의 spectral_film_lut(https://github.com/JanLohse/spectral_film_lut). 저작권 글을 같이 둔다.
+  PORTRA-800-PUSH2   CC BY-SA 4.0. 위의 필름 15종과 같은 조건(Andrea Volpato, spektrafilm).
+  같은 모음의 Amber, BW400, Fade, Classic Chrome, Classic Negative, Kodak 5218은 라이선스가 없어서 받지 않았다.
+[시험용] test_a, test_b, test_c   Claude가 만든 것. 자유롭게 쓴다.
+
+필름 이름은 어떤 필름을 흉내 냈는지 알리는 것이다. Kodak, Fujifilm이 만들거나 인증한 것이 아니다. 작품 안에서 필름 이름을 상표처럼 쓰지 않는다.
+라이선스 원문은 LICENSE_*.txt.
+
+[이진 사본] bin/이름.bin (2026-12-12): 위 .cube와 같은 표를 16비트로 적고 눌러 담은 사본이다(prototype/tools/lut_bin.js가 만든다. 값의 차이 0.0005 미만). 빨리 받으려고 만들었다.
+  원본 .cube는 그대로 두고, 사본에도 원본과 같은 라이선스와 출처 표기가 따른다(CC BY-SA 4.0인 것은 고쳤다는 사실을 이 줄로 적는다).

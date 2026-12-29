@@ -1,0 +1,118 @@
+{
+ "frames": 24,
+ "bones": 22,
+ "mat": 378044,
+ "matW": 66,
+ "matH": 432,
+ "sets": 2,
+ "people": [
+  {
+   "name": "Business_Male_01",
+   "walk": "m_walk_neutral_02",
+   "ls": 0.6768,
+   "speed": 1.269,
+   "nv": 1299,
+   "ni": 7797,
+   "pos": 0,
+   "bi": 15588,
+   "bw": 20784,
+   "idx": 25980
+  },
+  {
+   "name": "Female_Adult_02",
+   "walk": "f_walk_neutral_01",
+   "ls": 0.6799,
+   "speed": 1.133,
+   "nv": 1327,
+   "ni": 7800,
+   "pos": 41576,
+   "bi": 57500,
+   "bw": 62808,
+   "idx": 68116
+  },
+  {
+   "name": "Male_Adult_15",
+   "walk": "m_walk_neutral_01",
+   "ls": 0.5641,
+   "speed": 0.94,
+   "nv": 1308,
+   "ni": 7800,
+   "pos": 83716,
+   "bi": 99412,
+   "bw": 104644,
+   "idx": 109876
+  },
+  {
+   "name": "Business_Female_03",
+   "walk": "f_walk_neutral_04",
+   "ls": 0.7328,
+   "speed": 1.188,
+   "nv": 1312,
+   "ni": 7797,
+   "pos": 125476,
+   "bi": 141220,
+   "bw": 146468,
+   "idx": 151716
+  },
+  {
+   "name": "Male_Adult_02",
+   "walk": "m_walk_neutral_01",
+   "ls": 0.5595,
+   "speed": 0.932,
+   "nv": 1322,
+   "ni": 7800,
+   "pos": 167312,
+   "bi": 183176,
+   "bw": 188464,
+   "idx": 193752
+  },
+  {
+   "name": "Female_Adult_15",
+   "walk": "f_walk_neutral_03",
+   "ls": 0.5987,
+   "speed": 0.876,
+   "nv": 1329,
+   "ni": 7797,
+   "pos": 209352,
+   "bi": 225300,
+   "bw": 230616,
+   "idx": 235932
+  },
+  {
+   "name": "Business_Male_06",
+   "walk": "m_walk_neutral_02",
+   "ls": 0.6793,
+   "speed": 1.274,
+   "nv": 1311,
+   "ni": 7800,
+   "pos": 251528,
+   "bi": 267260,
+   "bw": 272504,
+   "idx": 277748
+  },
+  {
+   "name": "Female_Adult_03",
+   "walk": "f_walk_neutral_02",
+   "ls": 0.7548,
+   "speed": 1.224,
+   "nv": 1359,
+   "ni": 7800,
+   "pos": 293348,
+   "bi": 309656,
+   "bw": 315092,
+   "idx": 320528
+  },
+  {
+   "name": "Business_Female_02",
+   "walk": "f_walk_slow_02",
+   "ls": 0.6042,
+   "speed": 0.884,
+   "nv": 1316,
+   "ni": 7797,
+   "pos": 336128,
+   "bi": 351920,
+   "bw": 357184,
+   "idx": 362448
+  }
+ ]
+}
